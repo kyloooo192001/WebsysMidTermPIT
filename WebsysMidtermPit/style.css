@@ -1,0 +1,109 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    font-size: x-large;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.section {
+    display: none;
+}
+
+#skills ul {
+    display: block;
+    gap: 15px;
+}
+
+.active {
+    color: yellow;
+    font-weight: bold;
+}
+
+.section{
+    width: 80vw;
+    margin: auto;
+}
+
+#profile {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.inf {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.infoText {
+    display: flex;
+    flex-direction: column;
+    font-size: larger;
+}
+
+.contactRow {
+    display: flex;
+    gap: 30px;
+}
+.contact {
+    margin: 0;
+    font-size: 18px;
+}
+
+.contactRow p::after {
+    content: "|";
+    margin-left: 15px;
+}
+
+.contactRow p:last-child::after {
+    content: "";
+}
+
+.desc {
+    margin-top: 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 700px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+}
+
+#contact textarea {
+    height: 120px;
+    resize: none;
+}
+
+#contact button {
+    width: 150px;
+    padding: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}

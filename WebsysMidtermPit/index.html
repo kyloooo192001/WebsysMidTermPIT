@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="welcome">Welcome to My Resume!</h1>
+        <nav>
+            <a href="#" data-target="about" class="active">About Me</a>
+            <a href="#" data-target="education">Education</a>
+            <a href="#" data-target="skills">Skills</a>
+            <a href="#" data-target="projects">Projects</a>
+            <a href="#" data-target="contact">Contact</a>
+        </nav>
+    </header>
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="inf">
+        <img src="kyle.jpg" alt="my pic" id="profile">
+
+        <div class="infoText">
+             <h3>Kyle Clarence L. Ayatal</h3>
+
+            <div class="contactRow">
+                <p class="contact">Lapasan, Cagayan de Oro</p>
+                <p class="contact">09384131048</p>
+            </div>
+        </div>
+    </div>
+    <div class="desc">
+    <p>
+        I am a 2nd year Bachelor of Science in Information Technology student at the University of Science and Technology of Southern Philippines (USTP). I am passionate about web development and continuously improving my skills in HTML, CSS, JavaScript, and database systems. 
+
+        I enjoy creating user-friendly and interactive web applications, and I am currently exploring modern technologies and frameworks to enhance my development skills.
+
+        My goal is to become a skilled full-stack developer and contribute to innovative and impactful projects in the future.
+    </p>
+</div>
+        
+    
+</section>
+
+<section id="education" class="section">
+    <h2>Education</h2>
+    <ul>
+        <li>Elementary School - Lanipao Elementary School </li>
+        <li>High School - Lala National High School </li>
+        <li>Senior High School - Lala National High School(STEM) </li>
+        <li>College - University of Science and Technology of Southern Philippines (BSIT) </li>
+    </ul>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul id="skillList">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+    <button onclick="toggleSkills()">Show/Hide Skills</button>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div id="projectContainer"></div>
+    <button id="loadProjects">Load Projects</button>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Name"><br>
+        <input type="email" id="email" placeholder="Email"><br>
+        <textarea id="message" placeholder="Message"></textarea><br>
+        <button type="submit">Send</button>
+    </form>
+    <p id="formMsg"></p>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
